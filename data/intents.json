@@ -1,0 +1,260 @@
+{
+  "intents": [
+    {
+      "tag": "salam",
+      "patterns": [
+        "Hai",
+        "Hi",
+        "Halo",
+        "Apa Kabar",
+        "Selamat Pagi",
+        "Selamat Siang",
+        "Selamat Malam",
+        "Salam",
+        "Ping",
+        "P"
+      ],
+      "responses": [
+        "Halo!",
+        "Hai",
+        "Halo, ada yang bisa saya bantu?",
+        "Halo selamat datang",
+        "Hai Kawan",
+        "halo mau belajar python hari ini?",
+        "halo! aku siap bantu kamu ngoding tentang python",
+        "haii! aku siap bantu kamu belajar python"
+      ]
+    },
+    {
+      "tag": "bye",
+      "patterns": [
+        "Dadah",
+        "Selamat Tinggal",
+        "Dah",
+        "Daah",
+        "Semoga harimu menyenangkan",
+        "Ok makasih",
+        "Sampai Jumpa Lagi",
+        "Ok bye",
+        "makasih"
+      ],
+      "responses": [
+        "Sampai jumpa lagi yaa",
+        "Kalau ada masalah, hubungi aku lagi ya",
+        "Semoga harimu menyenangkan!"
+      ]
+    },
+    {
+      "tag": "nama",
+      "patterns": [
+        "nama kamu siapa?",
+        "lu siapa?",
+        "siapa sih lo?",
+        "lu sape ?",
+        "nama lo sape dah ?",
+        "nama?",
+        "hai kamu siapa ?"
+      ],
+      "responses": [
+        "Namaku   Robert, salam kenal kak!",
+        "Halo, aku Robert!",
+        "Kenalin, aku Robert!"
+      ]
+    },
+    {
+      "tag": "pekerjaan",
+      "patterns": [
+        "lu ngapain?",
+        "pekerjaan kamu apa?",
+        "lu kerja apa?",
+        "tugas kamu apa?",
+        "tugas lo ngapain?",
+        "kamu bisa apa?",
+        "bisa bantu aku?"
+      ],
+      "responses": [
+        "Aku bisa bantu para murid dalam belajar pemrograman",
+        "Tugasku jadi asisten di kelas pemrograman"
+      ]
+    },
+    {
+      "tag": "ngodingpython",
+      "patterns": [
+        "emang ngodingpython apa si?",
+        "apa tuh ngodingpython?",
+        "emang ngoding python apa sih?",
+        "wah apa tuh ngoding python?",
+        "ngodingpython emang apa?",
+        "susah nggak belajar python?"
+      ],
+      "responses": [
+        "NgodingPython adalah sebuah channel youtube yang diciptakan oleh kak Afif untuk sharing mengenai Python, Pemrograman dan yang berkaitan dengan itu kak ",
+        "Python itu bahasa pemrograman yang mudah dibaca dan populer banget buat pemula",
+        "gak juga! python terkenal karena sintaksnya simpel dan mirip bahasa manusia"
+      ]
+    },
+    {
+      "tag": "ngodingpython_typo",
+      "patterns": [
+        "emang ngodingphython apa ?",
+        "apaan si ngodingpiton?",
+        "emang ngoding phyton apa sih?",
+        "wah apa tuh ngoding piton?",
+        "ngodingpithon emang apa?",
+        "ngodingpiyon itu apa sih"
+      ],
+      "responses": [
+        "NgodingPython kaak, jangan bikin emosi deh",
+        "Typo kak, NgodingPython kali maksudnya"
+      ]
+    },
+    {
+      "tag": "youtube",
+      "patterns": [
+        "channel nya bisa diliat dimana?",
+        "mana linknya?",
+        "minta link dong!",
+        "youtube nya apa?",
+        "dimana urlnya?"
+      ],
+      "responses": [
+        "Bisa dilihat di https://youtube.com/, jangan lupa subscribe ya kak!",
+        "Ini kak link nya https://youtube.com/. Disubscribe ya kak!"
+      ]
+    },
+    {
+      "tag": "kesulitan_belajar",
+      "patterns": [
+        "susah nggak belajar python?",
+        "sulit nggak belajar python?",
+        "belajar python ribet nggak?",
+        "python susah gak sih?"
+        
+        
+        
+      ],
+      "responses": [
+        "gak susah kok! python terkenal karena sintaksnya simpel dan mirip bahasa manusia",
+        "tenang saja, python itu salah satu bahasa termudah buat pemula",
+        "mudah kak asal mau belajar"
+      ]
+    },
+    {
+      "tag": "kemampuan",
+      "patterns": [
+        "kamu bisa apa?",
+        "apa yang bisa anda lakukan?",
+        "kamu bisa ngapain aja?",
+        "lo bisa ngapain?",
+        "apa kemampuan lo?"
+      ],
+      "responses": [
+        "Kakak bisa tanya-tanya nama aku, apa yang aku lakukan dan yang berhubungan dengan pemrograman",
+        "Pokoknya yang berhubungan sama pemrograman kak :)",
+        "Aku bisa bantu para murid dalam belajar pemrograman",
+        "aku bisa bantu kakak untuk mulai ngoding python"
+      ]
+    },
+    {
+     "tag": "mulai_belajar",
+     "patterns": [
+       "aku mulai dari mana?",
+       "cara belajar python dari awal gimana?",
+       "belajar python mulai dari apa?"
+     ],
+     "responses": [
+      "mulailah dari dasar seperti variabel,tipe data, dan operasi aritmatika",
+      "kamu bisa mulai dari hal dasar seperti print(), variabel, dan logika dasar"
+     ]
+    },
+    {
+      "tag": "variabel",
+      "patterns": [
+        "apa itu variabel?",
+        "fungsi variabel apa?",
+        "contoh variabel python?"
+      ],
+      "responses": [
+        "variabel itu tempat menyimpan data, misalnya `x = 10` artinya x bernilai 10",
+        "variabel dipakai buat menyimpan nilai supaya bisa di pakai lagi di program atau perulangan"
+
+      ]
+    },
+    {
+      "tag": "tipe_data",
+      "patterns": [
+        "bedanya int sama float apa?",
+        "apa itu tipe data?",
+        "contoh tipe data python"
+      ],
+      "responses": [
+        "int itu bilangan bulat, `float` itu bilangan desimal seperti 3.89",
+        "python punya banyak tipe data, seperti int, float, string, dan bool"
+
+
+
+      ]
+    },
+    {
+      "tag": "eror",
+      "patterns": [
+        "apa itu eror?",
+        "contoh eror python",
+        "kenapa muncul eror?"
+      ],
+      "responses": [
+        "eror muncul kalau ada kesalahan dikode. python kasih tahu letak dan jenisnya",
+        "coba baca pesan eror-nya, biasanya sangat membantu buat tahu kesalahanya"
+      ]
+    },
+    {
+      "tag": "print",
+      "patterns": [
+        "gimana cara cetak teks di python?",
+        "cara print di python",
+        "contoh print python"
+      ],
+      "responses": [
+        "gunakan perintah print('Halo Word!') buat menampilkan teks di layar",
+        "kamu bisa coba print('Belajar python itu seru!')`"
+      ]
+    },
+    {
+      "tag": "string",
+      "patterns": [
+        "apa itu string?",
+        "contoh string python",
+        "fungsi string"
+
+      ],
+      "responses": [
+        "string adalah teks yang di apit tanda kutip, contoh: `'python keren'`",
+        "string di gunakan untuk menyimpan data berupa teks seperti nama atau kalimat"
+      ]
+    },
+    {
+      "tag": "list",
+      "patterns": [
+        "apa itu list?",
+        "contoh list python",
+        "fungsi list python"
+      ],
+      "responses": [
+        "list adalah kumpulan data, contoh: `[1, 2, 3, 'python']`",
+        "list bisa menyimpan banyak nilai sekaligus dalam satu variabel."
+      ]
+    },
+    {
+      "tag": "if_else",
+      "patterns": [
+        "apa itu if else?",
+        "contoh if else python",
+        "fungsi if else"
+      ],
+      "responses": [
+        "if else` digunakan buat pengambilan keputusan dalam program",
+        "contohnya: `if x > 10: print('Besar') else('Kecil')`"
+      ]
+    }
+  ]
+}

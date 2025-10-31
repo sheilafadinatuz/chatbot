@@ -1,0 +1,1 @@
+Program ini menggunakan Library scikit_learn, pandas dan numpy
